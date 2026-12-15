@@ -2,10 +2,6 @@
 
 Aplicación web y modelo de aprendizaje profundo basado en un **Dual-Head Variational Autoencoder (VAE)** para predecir el perfil metabólico fecal (**466 metabolitos identificados**) a partir de abundancias relativas de géneros bacterianos del microbioma intestinal (**157 géneros centrales**), en el contexto de Enfermedad Inflamatoria Intestinal (**IBD**: *Crohn's Disease* [CD], *Ulcerative Colitis* [UC] y controles sanos).
 
-[[https://static.streamlit.io/badges/streamlit_badge_black_white.svg]](https://vae-metaboloma-kjiftpeuexqsc5xwxrfvym.streamlit.app/)
-
-Aplicación web y modelo de aprendizaje profundo basado en un **Dual-Head Variational Autoencoder (VAE)** para predecir el perfil metabólico fecal (**466 metabolitos identificados**) a partir de abundancias relativas de géneros bacterianos del microbioma intestinal (**157 géneros centrales**), en el contexto de Enfermedad Inflamatoria Intestinal (**IBD**: *Crohn's Disease* [CD], *Ulcerative Colitis* [UC] y controles sanos).
-
 **Demo en vivo:** [Abrir la aplicación web](https://vae-metaboloma-kjiftpeuexqsc5xwxrfvym.streamlit.app/)
 
 ---
