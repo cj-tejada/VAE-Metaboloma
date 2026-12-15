@@ -6,7 +6,7 @@ Aplicación web y modelo de aprendizaje profundo basado en un **Dual-Head Variat
 
 ## Arquitectura del Modelo
 
-[Arquitectura_VAE.jpeg]
+![Arquitectura_VAE](Arquitectura_VAE.jpeg)
 
 En lugar de un VAE estándar que solo reconstruye su entrada, este proyecto implementa un **Dual-Head VAE**:
 - **Preprocesamiento:** Transformación *Centered Log-Ratio* (**CLR**) + `StandardScaler` sobre 157 géneros filtrados ($\text{prevalencia} \ge 20\%$, $\text{abundancia media} \ge 5 \times 10^{-4}$), y transformación `log1p` + `StandardScaler` sobre los 466 metabolitos anotados.
